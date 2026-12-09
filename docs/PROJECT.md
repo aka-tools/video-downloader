@@ -19,7 +19,7 @@ as timestamped bullet points (`<title> - transcript.txt`).
 First release v1.0.0 published 2026-12-09: https://github.com/aka-tools/video-downloader/releases/latest
 Commits are authored as "AKA <aka-tools@users.noreply.github.com>" (never the owner's full name).
 This Claude project mirrors the repo; GitHub wins on any difference.
-This Claude project mirrors it. Releases: Actions → "Build & release" → Run workflow.
+Releases: Actions → "Build & release" → Run workflow.
 
 ## Folder layout (main folder shows only Setup.bat)
 ```
