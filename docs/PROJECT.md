@@ -15,7 +15,8 @@ YouTube, Vimeo and 1,000+ sites, with subtitles embedded in the .mp4 and a trans
 as timestamped bullet points (`<title> - transcript.txt`).
 
 ## Master copy
-**GitHub repository (public) = single source of truth** once published (see docs/PUBLISHING.md).
+**GitHub repository (public) = single source of truth:** https://github.com/aka-tools/video-downloader
+First release v1.0.0 published 2026-12-09: https://github.com/aka-tools/video-downloader/releases/latest
 This Claude project mirrors it. Releases: Actions → "Build & release" → Run workflow.
 
 ## Folder layout (main folder shows only Setup.bat)
@@ -50,11 +51,12 @@ play triangle and a download arrow.
 - YouTube etc.: only the original caption track + English + Arabic.
 
 ## Open items / next steps
-1. Publish the GitHub repo (docs/PUBLISHING.md). `UPDATE_REPO` is stamped automatically by the release build.
+1. ✅ Repo published and v1.0.0 released (2026-12-09). `UPDATE_REPO` is stamped automatically by the release build.
 2. Code signing (removes the SmartScreen warning) before any public launch.
-3. Enable GitHub private vulnerability reporting (no email published).
+3. Enable GitHub private vulnerability reporting (no email published), if not done yet.
 4. Check that Zigurat and Panopto terms allow public distribution.
 5. Final smoke test on a clean Windows PC.
+6. Decide the hidden version number: while it stays 1.0.0, every release reuses tag v1.0.0 and the app never shows update notices.
 
 ## Ideas backlog
 Whole Canvas module/course download · cancel/pause + queue · AI summary of the transcript.

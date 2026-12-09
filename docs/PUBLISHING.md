@@ -1,5 +1,9 @@
 # Publishing Video Downloader on GitHub (no command line)
 
+**Status:** done. The repository is public at https://github.com/aka-tools/video-downloader
+and the first release (v1.0.0, `VideoDownloader-Setup-V1.exe`) was published on 2026-12-09.
+Steps 0–4 below are kept for reference; for a new release, go straight to step 5.
+
 About 20 minutes the first time. After that, a release is one click.
 
 ## 0. Privacy first (2 min, do this BEFORE publishing)

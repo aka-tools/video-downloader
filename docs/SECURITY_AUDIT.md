@@ -56,14 +56,14 @@ Canvas sign-in. Do a final smoke test on a clean Windows PC before public releas
 
 1. **Malware already running as the user** can read anything that user can, including the DPAPI-protected login. No user-level app can prevent this. Mitigation: sign out when not needed.
 2. **Malformed media parsed by FFmpeg.** FFmpeg only remuxes (no re-encoding), which limits exposure but doesn't remove it. Mitigation: ship updates when FFmpeg releases fixes.
-3. **User-writable install folder** (standard for per-user apps, e.g. VS Code's user installer): another process running as the same user could replace files. The install-time checksum detects tampering only at install.
+3. **User-writable install folder** (standard for per-user apps, e.g. VS Code's user installer): another process running as the same user could replace files. The published SHA-256 and build attestation prove only the downloaded installer, not files changed after installation.
 4. **Unsigned executable:** SmartScreen warns, and users can't cryptographically confirm the publisher (see §6).
 5. **Site changes:** Canvas, Panopto or video sites can change. That breaks features but has no security impact.
 
 ## 6. Before a PUBLIC free launch (blocking)
 
 1. **Code-sign the .exe** (e.g. Azure Trusted Signing, or an OV/EV certificate). This removes the SmartScreen warning and proves the publisher.
-2. **Publish through the included GitHub Actions pipeline** (`.github/workflows/release.yml`) ✅ ready: Actions → "Build & release" → Run workflow. It builds on a clean Microsoft-hosted Windows machine (never a personal PC), re-runs the scans, and publishes the checksum plus a signed build-provenance attestation.
+2. **Publish through the included GitHub Actions pipeline** (`.github/workflows/release.yml`) ✅ done: first release v1.0.0 published 2026-12-09 at https://github.com/aka-tools/video-downloader/releases/latest (all scans and tests passed on the build machine). It builds on a clean Microsoft-hosted Windows machine (never a personal PC), re-runs the scans, and publishes the checksum plus a signed build-provenance attestation.
 3. **Update channel:** ✅ built into V1 (`updater.py`). The official GitHub build stamps the repository in automatically; re-release at least monthly.
 4. **Licensing:** keep `THIRD_PARTY_NOTICES.txt` in every package (FFmpeg is GPL v3); ✅ freeware EULA in `app/LICENSE.txt`.
 5. **Terms and privacy:** publish the privacy statement (no data collected). Check that public distribution of a tool aimed at Canvas/Panopto is acceptable under your institution's and Panopto's terms. Users must only download recordings they are permitted to keep.

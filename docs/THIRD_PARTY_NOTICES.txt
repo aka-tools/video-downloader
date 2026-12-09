@@ -2,24 +2,29 @@ THIRD-PARTY SOFTWARE NOTICES
 ============================
 Video Downloader includes the following open-source components. Each remains under
 its own license. When redistributing Video Downloader you must keep this file.
+Versions listed are those in the official build (build_tools/requirements.lock).
 
-yt-dlp            Unlicense (public domain)        https://github.com/yt-dlp/yt-dlp
+yt-dlp 2026.10.26 Unlicense (public domain)        https://github.com/yt-dlp/yt-dlp
 FFmpeg            GPL v3 (this build includes GPL  https://ffmpeg.org/legal.html
                   components, e.g. x264)           Source: https://ffmpeg.org/download.html
-                  Bundled via imageio-ffmpeg       https://github.com/imageio/imageio-ffmpeg (BSD-2)
+                  Bundled via imageio-ffmpeg 0.8.1 https://github.com/imageio/imageio-ffmpeg (BSD-2)
                   Build source/details:            https://github.com/BtbN/FFmpeg-Builds
-Playwright        Apache License 2.0               https://github.com/microsoft/playwright-python
+Playwright 1.64.1 Apache License 2.0               https://github.com/microsoft/playwright-python
 Node.js           MIT (bundled with Playwright)    https://nodejs.org
-greenlet          MIT                              https://github.com/python-greenlet/greenlet
-pyee              MIT                              https://github.com/jfhbrook/pyee
+greenlet 3.5.6    MIT                              https://github.com/python-greenlet/greenlet
+pyee 14.0.0       MIT                              https://github.com/jfhbrook/pyee
 typing-extensions PSF License                      https://github.com/python/typing_extensions
-Python runtime    PSF License                      https://www.python.org/
+Python 3.12       PSF License                      https://www.python.org/
 PyInstaller       GPL v2 with bootloader exception https://pyinstaller.org (the exception allows
                   distributing the built app under any license)
+Inno Setup        Inno Setup License (free, incl. https://jrsoftware.org/files/is/license.txt
+                  commercial use)                  Used only to create the installer.
 
 GPL notice for FFmpeg: FFmpeg is distributed unmodified. Its complete source code is
 available from the links above. You may redistribute and/or modify FFmpeg under the
-terms of the GNU General Public License v3.
+terms of the GNU General Public License v3. If you cannot obtain the corresponding
+source from those links, request it through the official download page's Issues tab
+(https://github.com/aka-tools/video-downloader/issues) and it will be provided.
 
 Microsoft Edge (used for sign-in) is NOT included; the app uses the copy already
 installed on Windows.

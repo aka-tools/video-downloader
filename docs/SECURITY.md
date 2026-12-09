@@ -13,13 +13,14 @@ You will get a reply within 7 days. Fixes for confirmed issues are published as 
 release on the releases page.
 
 ## Verifying a download
-1. Download only from this repository's **Releases** page.
+1. Download only from the official **Releases** page:
+   https://github.com/aka-tools/video-downloader/releases/latest
 2. Compare the installer's SHA-256 with the `.sha256` file on the releases page
    (PowerShell: `Get-FileHash .\VideoDownloader-Setup-V1.exe`).
 3. Right-click the installer > Properties > Details: publisher and copyright must read
    "AKA". Once code-signed, also check the Digital Signatures tab.
 4. Builds made by the official pipeline can be verified with
-   `gh attestation verify VideoDownloader-Setup-V1.exe -R <owner>/<repo>`.
+   `gh attestation verify VideoDownloader-Setup-V1.exe -R aka-tools/video-downloader`.
 
 ## What the app does and does not do
 - Runs as the normal user; needs no administrator rights; installs no services,

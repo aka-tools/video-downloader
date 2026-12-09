@@ -5,10 +5,16 @@ Free to use and to share unmodified - see LICENSE.txt.
 Download Canvas/Panopto lecture recordings (and videos from YouTube, Vimeo and
 1,000+ other sites) together with a timestamped transcript.
 
+Official download page (the only safe source):
+   https://github.com/aka-tools/video-downloader/releases/latest
+
 
 INSTALL  (one file, about 1 minute, no administrator rights needed)
 -------
-Double-click  VideoDownloader-Setup-V1.exe  and click Install.
+1. Open the download page above and click  VideoDownloader-Setup-V1.exe
+   (under "Assets").
+2. Double-click the downloaded file and click Install.
+You do NOT need Python or Setup.bat - those are only for building the app.
 "Video Downloader" appears in the Start menu (and on the Desktop if you choose).
 
    Windows may show "Windows protected your PC" because the app is not yet
@@ -24,7 +30,8 @@ First time only:  click "Sign in to Canvas", sign in normally in the window that
 
 Every time:       1. Copy the Canvas lecture page link from your browser.
                   2. Open Video Downloader (it pastes the link for you).
-                  3. Click Download.
+                  3. Check "Save to" - keep it a short folder path.
+                  4. Click Download.
 
 You get, in Downloads\Videos (changeable). Lecture files are named by session,
 e.g. "M6U3 LS1 - Lilian Ho":
@@ -68,7 +75,8 @@ institution's rules on recordings.
 UPDATES
 -------
 When a new version is out, the app shows "Version X is available". Click
-"Get the update", download the new VideoDownloader-Setup .exe and run it.
+"Get the update", download the new VideoDownloader-Setup .exe from the official
+download page and run it.
 Your settings and sign-in are kept.  Help > Check for updates checks on demand.
 
 
@@ -88,4 +96,8 @@ TROUBLESHOOTING
 * "The system cannot find the path specified" when opening a file: the folder path
   is too long for Windows (over 260 characters in total). Choose a shorter
   "Save to" folder; the app warns you when a folder is too long.
+* "Python 3.10 or newer is required" from Setup.bat: you don't need Setup.bat.
+  Download the ready installer from the official page instead (see INSTALL).
 * Logs for support: File > Open log folder.
+* Questions or problems: the "Issues" tab on the official page. Security
+  problems: see SECURITY.md (report privately).

@@ -5,7 +5,12 @@ Users see "V1". Internally the app uses the number 1.0.0 (for the update check).
 
 ---
 
-## V1 — November 2026 (current)
+## V1 — November–December 2026 (current)
+
+**Released 2026-12-09** at https://github.com/aka-tools/video-downloader/releases/latest
+(`VideoDownloader-Setup-V1.exe`, built and checked by GitHub Actions).
+Docs refreshed: user guide and front page point to the official download page; license names
+the publisher "AKA" and the official page; third-party notices list exact versions and Inno Setup.
 
 **Lectures (Canvas / Panopto)**
 - Sign in to Canvas once inside the app; afterwards paste a Canvas lecture page link and click
